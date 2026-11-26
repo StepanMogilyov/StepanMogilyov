@@ -92,3 +92,10 @@
   <a href="https://support.atlassian.com/confluence-cloud/"><img src="./assets/tech/confluence.svg" alt="Confluence" title="Confluence" height="30"></a>
   <a href="https://www.notion.com/help"><img src="./assets/tech/notion.svg" alt="Notion" title="Notion" height="30"></a>
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/serpiente-dark.svg" />
+    <img width="100%" alt="Animated snake moving through a GitHub contribution calendar" src="./assets/serpiente-light.svg" />
+  </picture>
+</p>
