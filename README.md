@@ -59,6 +59,7 @@
 
 <p>
   <picture><img src="./assets/sections/testing.svg" alt="Testing" width="960"></picture><br>
+  <a href="https://martinfowler.com/bliki/UnitTest.html"><img src="./assets/tech/unit-testing.svg" alt="Unit" title="Unit" height="30"></a>
   <a href="https://jestjs.io/docs/getting-started"><img src="./assets/tech/jest.svg" alt="Jest" title="Jest" height="30"></a>
   <a href="https://nodejs.org/api/test.html"><img src="./assets/tech/node-test.svg" alt="node:test" title="node:test" height="30"></a>
   <a href="https://docs.cypress.io/app/get-started/why-cypress"><img src="./assets/tech/cypress.svg" alt="Cypress" title="Cypress" height="30"></a>
@@ -79,10 +80,16 @@
 </p>
 
 <p>
-  <picture><img src="./assets/sections/database-api-clients.svg" alt="Database &amp; API clients" width="960"></picture><br>
+  <picture><img src="./assets/sections/development-tools.svg" alt="Development tools" width="960"></picture><br>
+  <a href="https://code.visualstudio.com/docs"><img src="./assets/tech/vscode.svg" alt="VS Code" title="VS Code" height="30"></a>
   <a href="https://www.mongodb.com/docs/compass/"><img src="./assets/tech/mongodb-compass.svg" alt="MongoDB Compass" title="MongoDB Compass" height="30"></a>
   <a href="https://dbeaver.com/docs/dbeaver/"><img src="./assets/tech/dbeaver.svg" alt="DBeaver" title="DBeaver" height="30"></a>
   <a href="https://learning.postman.com/docs/getting-started/overview/"><img src="./assets/tech/postman.svg" alt="Postman" title="Postman" height="30"></a>
+</p>
+
+<p>
+  <picture><img src="./assets/sections/ai-tools.svg" alt="AI tools" width="960"></picture><br>
+  <a href="https://openai.com/codex/"><img src="./assets/tech/codex.svg" alt="Codex" title="Codex" height="30"></a>
 </p>
 
 <p>
