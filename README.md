@@ -94,8 +94,5 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/serpiente-dark.svg" />
-    <img width="100%" alt="Animated snake moving through a GitHub contribution calendar" src="./assets/serpiente-light.svg" />
-  </picture>
+  <img width="100%" alt="Animated snake moving through a GitHub contribution calendar" src="./assets/serpiente-light.svg" />
 </p>
