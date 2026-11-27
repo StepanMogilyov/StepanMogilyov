@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="157" height="30" viewBox="0 0 157 30" role="img" aria-label="Playwright MCP">
+  <style>
+    .tech-surface { fill: #456C9A; fill-opacity: .14; }
+    .tragedy-mask { fill: #C43E3E; }
+    .comedy-mask { fill: #27834A; }
+    text { fill: #303943; }
+    @media (prefers-color-scheme: dark) {
+      .tech-surface { fill-opacity: .22; }
+      .tragedy-mask { fill: #D64949; }
+      .comedy-mask { fill: #299454; }
+      text { fill: #D6DFE9; }
+    }
+  </style>
+  <rect class="tech-surface" y="3" width="153" height="24" rx="6"/>
+  <svg x="6" y="5" width="20" height="20" viewBox="0 0 24 24">
+    <path class="tragedy-mask" d="M1 6c4 .5 8-1 12-4l2 5c1.2 3.7-.6 7.8-3.7 9.1-3.3 1.3-7.3-.5-8.6-4.2z"/>
+    <path d="m4.5 8.8 1.8-.6m2.9-1.1 1.8-.7m-4.3 6.3c.6-1.9 2.6-2.6 4.3-1.7" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/>
+    <path class="comedy-mask" d="M9.5 8c4 2.8 8.9 4 13.5 3.4l-1.3 4.9c-1 3.9-4.7 6.5-8.2 5.5-3.4-.9-5.6-4.7-4.7-8.7z"/>
+    <path d="m11.7 13.3 2 .6m3.3.9 2 .4m-7 1.5c.8 2.1 3 2.7 4.8 1.3" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/>
+  </svg>
+  <text x="32" y="20.5" font-family="Arial, Helvetica, sans-serif" font-size="16">Playwright MCP</text>
+</svg>

@@ -19,11 +19,14 @@
   <a href="https://trpc.io/docs"><img src="./assets/tech/trpc.svg" alt="tRPC" title="tRPC" height="30"></a>
   <a href="https://graphql.org/learn/"><img src="./assets/tech/graphql.svg" alt="GraphQL" title="GraphQL" height="30"></a>
   <a href="https://www.rfc-editor.org/rfc/rfc6455.html"><img src="./assets/tech/websocket.svg" alt="WebSocket" title="WebSocket" height="30"></a>
+  <a href="https://axios.rest/pages/getting-started/first-steps"><img src="./assets/tech/axios.svg" alt="Axios" title="Axios" height="30"></a>
+  <a href="https://zod.dev/"><img src="./assets/tech/zod.svg" alt="Zod" title="Zod" height="30"></a>
 </p>
 
 <p>
   <picture><img src="./assets/sections/frontend-state.svg" alt="Frontend &amp; state" width="960"></picture><br>
   <a href="https://react.dev/learn"><img src="./assets/tech/react.svg" alt="React" title="React" height="30"></a>
+  <a href="https://reactrouter.com/7.9.6/upgrading/v6#upgrade-to-v7"><img src="./assets/tech/react-router-dom.svg" alt="React Router DOM" title="React Router DOM" height="30"></a>
   <a href="https://react-hook-form.com/docs"><img src="./assets/tech/reacthookform.svg" alt="React Hook Form" title="React Hook Form" height="30"></a>
   <a href="https://redux.js.org/introduction/getting-started"><img src="./assets/tech/redux.svg" alt="Redux" title="Redux" height="30"></a>
   <a href="https://redux.js.org/usage/writing-logic-thunks#redux-thunk-middleware"><img src="./assets/tech/redux-thunk.svg" alt="Redux Thunk" title="Redux Thunk" height="30"></a>
@@ -66,9 +69,11 @@
 </p>
 
 <p>
-  <picture><img src="./assets/sections/version-control-delivery.svg" alt="Version control &amp; delivery" width="960"></picture><br>
+  <picture><img src="./assets/sections/version-control-delivery.svg" alt="Version control, build &amp; delivery" width="960"></picture><br>
   <a href="https://git-scm.com/docs"><img src="./assets/tech/git.svg" alt="Git" title="Git" height="30"></a>
+  <a href="https://git-scm.com/docs/git-submodule"><img src="./assets/tech/git-submodules.svg" alt="Git Submodules" title="Git Submodules" height="30"></a>
   <a href="https://docs.gitlab.com/"><img src="./assets/tech/gitlab.svg" alt="GitLab" title="GitLab" height="30"></a>
+  <a href="https://yarnpkg.com/getting-started"><img src="./assets/tech/yarn.svg" alt="Yarn" title="Yarn" height="30"></a>
   <a href="https://docs.docker.com/"><img src="./assets/tech/docker.svg" alt="Docker" title="Docker" height="30"></a>
   <a href="https://docs.gitlab.com/ci/"><img src="./assets/tech/ci-cd.svg" alt="CI/CD" title="CI/CD" height="30"></a>
 </p>
@@ -90,6 +95,8 @@
 <p>
   <picture><img src="./assets/sections/ai-tools.svg" alt="AI tools" width="960"></picture><br>
   <a href="https://openai.com/codex/"><img src="./assets/tech/codex.svg" alt="Codex" title="Codex" height="30"></a>
+  <a href="https://modelcontextprotocol.io/docs/getting-started/intro"><img src="./assets/tech/mcp.svg" alt="MCP" title="MCP" height="30"></a>
+  <a href="https://github.com/microsoft/playwright-mcp"><img src="./assets/tech/playwright-mcp.svg" alt="Playwright MCP" title="Playwright MCP" height="30"></a>
 </p>
 
 <p>
