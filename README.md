@@ -15,6 +15,7 @@
   <picture><img src="./assets/sections/backend-apis.svg" alt="Backend &amp; APIs" width="960"></picture><br>
   <a href="https://nodejs.org/docs/latest/api/"><img src="./assets/tech/nodejs.svg" alt="Node.js" title="Node.js" height="30"></a>
   <a href="https://expressjs.com/en/starter/installing/"><img src="./assets/tech/express.svg" alt="Express" title="Express" height="30"></a>
+  <a href="https://docs.nestjs.com/"><img src="./assets/tech/nestjs.svg" alt="NestJS" title="NestJS" height="30"></a>
   <a href="https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm"><img src="./assets/tech/rest-api.svg" alt="REST API" title="REST API" height="30"></a>
   <a href="https://trpc.io/docs"><img src="./assets/tech/trpc.svg" alt="tRPC" title="tRPC" height="30"></a>
   <a href="https://graphql.org/learn/"><img src="./assets/tech/graphql.svg" alt="GraphQL" title="GraphQL" height="30"></a>
@@ -26,6 +27,7 @@
 <p>
   <picture><img src="./assets/sections/frontend-state.svg" alt="Frontend &amp; state" width="960"></picture><br>
   <a href="https://react.dev/learn"><img src="./assets/tech/react.svg" alt="React" title="React" height="30"></a>
+  <a href="https://nextjs.org/docs"><img src="./assets/tech/nextjs.svg" alt="Next.js" title="Next.js" height="30"></a>
   <a href="https://reactrouter.com/7.9.6/upgrading/v6#upgrade-to-v7"><img src="./assets/tech/react-router-dom.svg" alt="React Router DOM" title="React Router DOM" height="30"></a>
   <a href="https://react-hook-form.com/docs"><img src="./assets/tech/reacthookform.svg" alt="React Hook Form" title="React Hook Form" height="30"></a>
   <a href="https://redux.js.org/introduction/getting-started"><img src="./assets/tech/redux.svg" alt="Redux" title="Redux" height="30"></a>
